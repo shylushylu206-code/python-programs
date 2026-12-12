@@ -1,0 +1,10 @@
+integer=int(input())
+li=list(map(int,input().split()))
+value=int(input())
+li.append(value)
+value,index=list(map(int,input().split()))
+li.insert(index,value)
+remove=int(input())
+li.remove(remove)
+print(*li)
+ 
